@@ -43,24 +43,13 @@ footer{margin-top:14px;color:var(--muted);font-size:.8rem}
 <a class="btn" href="https://wa.me/201111137805" target="_blank" rel="noopener">
 <span class="ic w">&#128172;</span><span>كلمنا على واتساب<small>01111137805</small></span></a>
 
-<button class="btn" id="instapay" type="button">
-<span class="ic i">&#128179;</span><span>الدفع عبر إنستا باي<small>اضغط لنسخ الرقم: 01111137805</small></span></button>
+<a class="btn" href="https://ipn.eg/C/Q/eliakaram/instapay?ISIGN=23052601MEUCIQD4/nBMW4kwi497g5XzHZVe4mSSHy38R6vueg/BQhXZXgIgTlkZbV3hMxYY+HCvOG1rMvF3cRaae2moLRhens5kNgA=" target="_blank" rel="noopener">
+<span class="ic i">&#128179;</span><span>الدفع عبر إنستا باي<small>يفتح تطبيق إنستا باي على شاشة الدفع</small></span></a>
 
 <a class="btn" href="https://www.facebook.com/elgawhara.store.eg" target="_blank" rel="noopener">
 <span class="ic f">f</span><span>صفحتنا على فيسبوك<small>تابعنا لآخر العروض</small></span></a>
 
-<div class="toast" id="toast" aria-live="polite"></div>
 <footer>شكرًا لثقتكم في الجوهرة &#128153;</footer>
 </main>
-<script>
-document.getElementById('instapay').addEventListener('click',function(){
-var n='01111137805',t=document.getElementById('toast');
-var android=/Android/i.test(navigator.userAgent);
-function openApp(){if(android){setTimeout(function(){location.href='intent://#Intent;package=com.egyptianbanks.instapay;S.browser_fallback_url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.egyptianbanks.instapay;end'},600)}}
-function ok(){t.textContent='تم نسخ الرقم '+n+(android?' — جاري فتح إنستا باي...':' — افتح تطبيق إنستا باي وحوّل عليه');openApp()}
-function fb(){var a=document.createElement('textarea');a.value=n;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){t.textContent='رقم إنستا باي: '+n}document.body.removeChild(a)}
-try{navigator.clipboard.writeText(n).then(ok,fb)}catch(e){fb()}
-});
-</script>
 </body>
 </html>
